@@ -1,0 +1,86 @@
+:root {
+  /* Цвета */
+--green: rgba(157, 255, 58, 1);
+--white: rgba(229, 229, 229, 1);
+--gray-1: rgba(153, 153, 153, 1);
+--gray-2: rgba(77, 77, 77, 1);
+--gray-3: rgba(46, 46, 46, 1);
+--gray-4: rgba(15, 15, 15, 1);
+--black: rgba(0, 0, 0, 1);
+
+  /* Типографика - Заголовки */
+--title-1-font-family: "Alexandria", Helvetica;
+--title-1-font-weight: 700;
+--title-1-font-size: 64px;
+--title-1-letter-spacing: 0px;
+--title-1-line-height: 110.00000238418579%;
+--title-1-font-style: normal;
+
+--title-2-font-family: "Alexandria", Helvetica;
+--title-2-font-weight: 400;
+--title-2-font-size: 48px;
+--title-2-letter-spacing: 0px;
+--title-2-line-height: 100%;
+--title-2-font-style: normal;
+
+--title-3-font-family: "Alexandria", Helvetica;
+--title-3-font-weight: 400;
+--title-3-font-size: 40px;
+--title-3-letter-spacing: 0px;
+--title-3-line-height: 100%;
+--title-3-font-style: normal;
+
+  /* Подзаголовок */
+--subtitle-font-family: "Inter", Helvetica;
+--subtitle-font-weight: 400;
+--subtitle-font-size: 20px;
+--subtitle-letter-spacing: 0px;
+--subtitle-line-height: 139.9999976158142%;
+--subtitle-font-style: normal;
+
+  /* Кнопки */
+  --button-font-family: "Alexandria", Helvetica;
+  --button-font-weight: 400;
+  --button-font-size: 18px;
+  --button-letter-spacing: 0px;
+  --button-line-height: normal;
+  --button-font-style: normal;
+
+  /* Основной текст */
+  --text-1-font-family: "Alexandria", Helvetica;
+  --text-1-font-weight: 400;
+  --text-1-font-size: 16px;
+  --text-1-letter-spacing: 0px;
+  --text-1-line-height: normal;
+  --text-1-font-style: normal;
+
+  --text-2-font-family: "Alexandria", Helvetica;
+  --text-2-font-weight: 400;
+  --text-2-font-size: 14px;
+  --text-2-letter-spacing: 0px;
+  --text-2-line-height: normal;
+  --text-2-font-style: normal;
+
+  /* Подписи */
+  --caption-font-family: "Alexandria", Helvetica;
+  --caption-font-weight: 400;
+  --caption-font-size: 12px;
+  --caption-letter-spacing: 0px;
+  --caption-line-height: normal;
+  --caption-font-style: normal;
+
+  /* Мобильные заголовки */
+  --mobile-title-1-font-family: "Alexandria", Helvetica;
+  --mobile-title-1-font-weight: 500;
+  --mobile-title-1-font-size: 40px;
+  --mobile-title-1-letter-spacing: 0px;
+  --mobile-title-1-line-height: 110.00000238418579%;
+  --mobile-title-1-font-style: normal;
+
+  --mobile-title-2-font-family: "Alexandria", Helvetica;
+  --mobile-title-2-font-weight: 400;
+  --mobile-title-2-font-size: 28px;
+  --mobile-title-2-letter-spacing: 0px;
+  --mobile-title-2-line-height: 100%;
+  --mobile-title-2-font-style: normal;
+}
